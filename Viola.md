@@ -1,1 +1,3 @@
-**Role: ** Developer
+**Role**: Developer
+
+**Responsibilities**: 
