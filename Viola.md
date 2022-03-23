@@ -2,7 +2,7 @@
 
 **Role**: Developer
 
-**Task** - Develop a website for a Information & Technology College which will display details of courses available and allow users to register. 
+**Task** - Develop a website for a Information & Technology College which will display details of courses available and allow users to register. I will be focusing on the Module Class.
 
 
 **Weekly Progress**:-
