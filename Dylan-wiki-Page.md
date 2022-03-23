@@ -3,8 +3,8 @@
 
 ***
 
-My is Dylan and I will be the Developer for this project ! <br>
-I will be mostly be dealing with styling the different user interfaces. <br>
+My is Dylan and I will be the **Developer** for this project ! <br>
+I will be mostly be dealing with styling - CSS the different user interfaces. <br>
 In addition to that, I will be working on the Modules class (Its Views and Controllers)
 
 ***
