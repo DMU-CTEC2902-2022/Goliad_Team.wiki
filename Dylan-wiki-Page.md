@@ -16,6 +16,7 @@ I focused of the following
 instantiated properly
 * Desigining the registration form (views & controllers) for students
 * Desisgning the views and controllers to display the courses and list their modules
+
 I will be mostly be dealing with styling - CSS the different user interfaces. <br>
 In addition to that, I will be working on the Student class (Its Views and Controllers)
 
