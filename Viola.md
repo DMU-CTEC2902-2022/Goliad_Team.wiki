@@ -8,3 +8,4 @@
 **Weekly Progress**:-
 
 _22/03_ - Set up the MVC Project Structure based on documentation 
+15/04 - Created the course and module list view on web page
